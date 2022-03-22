@@ -1,3 +1,1 @@
-This Page is still editing  
-If you have any ideas please contact me
-
+[查看子服列表跟子服列表点我](https://github.com/YuanYuanOwO/Minecraft-Tianji-Server/wiki/%E5%88%97%E8%A1%A8)
